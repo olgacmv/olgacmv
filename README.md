@@ -16,8 +16,18 @@ Análisis de Sistemas para profundizar mi base técnica.
 JavaScript · HTML/CSS · Bootstrap · Java · SQL (Oracle) · Git
 
 ## Proyectos destacados
-- Galería de arte online (web)
-- Gestor de trabajadores (JavaScript, CRUD)
-- Diseño y scripts de base de datos (Oracle)
+- ### Galería de arte online (web)
+  
+- ### Gestor de trabajadores
+
+Aplicación web para registrar, buscar, editar y eliminar personal, con validaciones y datos guardados en el navegador.
+
+Partió como un trabajo académico grupal. Después lideré su mejora en cinco versiones: 18 issues, 9 errores corregidos, 4 funciones nuevas y 25 casos de prueba ejecutados. Desarrollado con apoyo de Claude y GitHub Copilot.
+
+**HTML · CSS · JavaScript · Bootstrap · Git**
+
+[Probar la aplicación](https://olgacmv.github.io/gestor-trabajadores/) · [Ver el repositorio](https://github.com/olgacmv/gestor-trabajadores)
+
+- ###  Diseño y scripts de base de datos (Oracle)
 
 📫 LinkedIn: https://www.linkedin.com/in/olgacmendezv/
