@@ -1,4 +1,4 @@
-# Hola, soy Olga Mendez 👋
+# Hola, soy Olga Méndez 👋
 
 **Jefa de Proyectos de software | Fintech y Open Finance**
 
