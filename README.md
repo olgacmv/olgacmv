@@ -17,6 +17,14 @@ JavaScript · HTML/CSS · Bootstrap · Java · SQL (Oracle) · Git
 
 ## Proyectos destacados
 - ### Galería de arte online (web)
+
+Sitio web de una galería ficticia, con catálogo adaptable, detalle de obras y formulario de contacto. Se puede recorrer con el teclado.
+
+Nació en tres evaluaciones de un ramo, en un trabajo grupal. Después lideré su mejora hasta publicarla: 13 issues, 6 errores corregidos y 21 casos de prueba ejecutados. Desarrollado con apoyo de Claude y GitHub Copilot.
+
+**HTML · CSS · JavaScript · Bootstrap · Git**
+
+[Visitar el sitio](https://olgacmv.github.io/galeria-arte-santiago/) · [Ver el repositorio](https://github.com/olgacmv/galeria-arte-santiago)
   
 - ### Gestor de trabajadores
 
